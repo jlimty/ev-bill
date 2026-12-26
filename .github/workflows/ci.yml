@@ -130,7 +130,7 @@ jobs:
           name: coverage
       # Third-party actions are pinned to a full commit SHA (Sonar rule
       # githubactions:S7637). Dependabot still updates the SHA and the comment.
-      - uses: SonarSource/sonarqube-scan-action@e805d875275f728fac1885b413934be6d7c63f65 # v8.4.1
+      - uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9.0.0
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
